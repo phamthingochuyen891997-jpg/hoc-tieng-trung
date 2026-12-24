@@ -1,0 +1,17 @@
+# Nguồn và giấy phép
+
+## Giọng người thật: `audio/h.json`, `audio/h2.json`
+
+[Audio-CMN](https://github.com/hugolpz/audio-cmn/) (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez.
+
+Thay đổi: đã cắt khoảng lặng, chỉnh âm lượng, nén lại và gộp vào tệp JSON. Hai tệp này được chia sẻ theo cùng giấy phép [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/).
+
+Trọng số nhận thanh điệu trong `index.html` được tính từ các bản thu Audio-CMN và từ giọng Kokoro.
+
+## Giọng AI: `audio/f.json`, `audio/f2.json`, `audio/m.json`, `audio/m2.json`, `audio/d.json`
+
+Tạo bằng mô hình [Kokoro-82M v1.1-zh](https://huggingface.co/hexgrad/Kokoro-82M-v1.1-zh), giấy phép Apache 2.0. Toàn văn giấy phép nằm trong `LICENSE-Kokoro-Apache-2.0.txt`.
+
+## Phông chữ
+
+Inter, Nunito và Noto Sans SC, tải từ Google Fonts, giấy phép SIL Open Font License.
