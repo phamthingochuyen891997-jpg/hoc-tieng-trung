@@ -2424,12 +2424,16 @@ document.addEventListener('submit',e=>{e.preventDefault();const g=i=>$('#own-'+i
  if(BASE[z])return toast('Từ '+z+' đã có sẵn trong app.');
  S.own[z]={zh:z,py:g('py'),hv:'',vi:g('vi'),t:Date.now()};addCard(z,0);save();draw();$('#add').open=true;$('#own-zh').focus();toast('Đã lưu '+z+'. Từ này nằm trong phần ôn hôm nay.')});
 const fromHash=()=>{const h=location.hash.slice(1);if(h=='lo-trinh')tab='hom-nay';else if(TABS.some(t=>t[0]==h))tab=h};
-addEventListener('hashchange',()=>{fromHash();ses=null;draw()});
+/* mã QR trong sách: #bai-71 mở bài, #hoi-thoai-11 mở hội thoại */
+const fromBook=()=>{const m=/^(bai|hoi-thoai)-(\d+)$/.exec(location.hash.slice(1));if(!m)return;const n=+m[2],o=m[1]=='bai';if(!(o?L:DIA)[n])return;
+ try{history.replaceState(null,'',location.pathname+location.search)}catch{}
+ tab=o?'hom-nay':'nghe-noi';o?open(n):A.dia(n)};
+addEventListener('hashchange',()=>{fromHash();ses=null;draw();fromBook()});
 const hot=window.claude?.hot;hot?.snapshot(()=>({ses,tab,find,openW,own:['zh','py','vi'].map(i=>$('#own-'+i)?.value||'')}));
 const boot=d=>{fromHash();if(d?.tab){tab=TABS.some(t=>t[0]==d.tab)?d.tab:'hom-nay';openW=d.openW||[];find=d.find||'';if(d.ses&&V[d.ses.p])ses=d.ses}
  /* cho phép micro làm trang tải lại: mở lại đúng từ đang luyện */
  try{const x=JSON.parse(localStorage.getItem(RK));localStorage.removeItem(RK);if(x&&Date.now()-x.t<12e4&&x.ses?.list&&!ses){ses=x.ses;tab='nghe-noi'}}catch{}
- draw();if(d?.own?.some(Boolean)&&$('#add')){$('#add').open=true;['zh','py','vi'].forEach((i,n)=>$('#own-'+i).value=d.own[n])}};
+ draw();fromBook();if(d?.own?.some(Boolean)&&$('#add')){$('#add').open=true;['zh','py','vi'].forEach((i,n)=>$('#own-'+i).value=d.own[n])}};
 hot?.ready?hot.ready(boot):boot(hot?.data);
 if(onB()){pack('s').catch(()=>{});pack('h3').catch(()=>{});pack(who()+'3').catch(()=>{})}connect();pack('h').catch(()=>{});pack(who()).catch(()=>{});for(const k of new Set((L[next()]?.w||[]).map(a=>PKS.filter(x=>x[0]<=+AI.get(a[0])).pop()[1])))if(k){pack('h'+k).catch(()=>{});pack(who()+k).catch(()=>{})}window.claude?.use('tts').then(t=>{T=t;if(t&&!localOK&&!ses)draw()}).catch(()=>{});
 }
