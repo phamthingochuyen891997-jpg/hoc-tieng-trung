@@ -1,6 +1,6 @@
 # Nguồn và giấy phép
 
-## Giọng người thật: `audio/h.json`, `audio/h2.json`, `audio/h3.json`, `audio/s.json`
+## Giọng người thật: `audio/h.json`, `audio/h2.json`, `audio/h3.json`, `audio/h4.json`, `audio/s.json`
 
 [Audio-CMN](https://github.com/hugolpz/audio-cmn/) (CC BY-SA 4.0, 2015), Chen Wang, Yue Tan, Nicolas Vion, Hugo Pierre Lopez.
 
