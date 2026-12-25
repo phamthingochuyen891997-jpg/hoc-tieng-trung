@@ -1,6 +1,6 @@
 # Học tiếng Trung hằng ngày
 
-App web giúp người Việt học tiếng Trung mỗi ngày trước chuyến đi Thượng Hải. App gồm 70 ngày học đầy đủ, 10 hội thoại, phần luyện thanh điệu và thẻ ôn từ.
+App web giúp người Việt học tiếng Trung mỗi ngày trước chuyến đi Thượng Hải. App có phần **Nhập môn** 21 bài cho người mới bắt đầu từ số 0 (thanh điệu, pinyin, nét chữ, 89 từ), rồi đến lộ trình chính với 70 ngày học đầy đủ, 12 hội thoại, phần luyện thanh điệu và thẻ ôn từ.
 
 ## Cách dùng
 
@@ -14,4 +14,5 @@ Bản ghi âm ở phần luyện thanh điệu chỉ được xử lý trong má
 
 - `index.html`: toàn bộ app
 - `audio/`: các bản thu giọng đọc
+- `strokes.json`: nét chữ và thứ tự viết
 - `CREDITS.md`: nguồn và giấy phép của giọng đọc
