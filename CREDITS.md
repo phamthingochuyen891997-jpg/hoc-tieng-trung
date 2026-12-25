@@ -14,7 +14,11 @@ Tạo bằng mô hình [Kokoro-82M v1.1-zh](https://huggingface.co/hexgrad/Kokor
 
 ## Nét chữ: `strokes.json`
 
-Trích từ [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) và [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), vốn lấy từ phông của Arphic Technology. Thay đổi: chỉ giữ 109 chữ dùng trong app và gộp vào một tệp. Dữ liệu này theo Arphic Public License, toàn văn trong `LICENSE-Arphic.txt`.
+Trích từ [hanzi-writer-data](https://github.com/chanind/hanzi-writer-data) và [Make Me a Hanzi](https://github.com/skishore/makemeahanzi), vốn lấy từ phông của Arphic Technology. Thay đổi: chỉ giữ 148 chữ dùng trong app và gộp vào một tệp. Dữ liệu này theo Arphic Public License, toàn văn trong `LICENSE-Arphic.txt`.
+
+## Hình trên thẻ từ: `pics.json`
+
+[Fluent Emoji](https://github.com/microsoft/fluentui-emoji) của Microsoft Corporation, giấy phép MIT, toàn văn trong `LICENSE-Fluent-Emoji-MIT.txt`. Quốc kỳ, hộ chiếu, cái bàn, bánh bao và hai ô màu đen, trắng là hình tự vẽ cho app.
 
 ## Phông chữ
 
